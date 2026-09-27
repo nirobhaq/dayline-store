@@ -22,6 +22,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.10.11",
+          "buildVersion": "64",
+          "date": "2026-09-27T16:00:01Z",
+          "localizedDescription": "Instant sharing again\n• Links shared from Safari (or any app) go straight to your sync server again — they appear on your Mac within a second, even when Dayline is closed\n• Works with FlareStore: the app now shares its sign-in with the share sheet (open Dayline once after updating)\n• Offline shares are still kept and added the next time you open Dayline — without duplicates",
+          "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.11/Dayline-1.10.11-unsigned.ipa",
+          "size": 4120071,
+          "sha256": "82df104bbc3fea670037ba2ddddd785440ea79a1c2abd34fe13a5c3ee1c481a1",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.10.10",
           "buildVersion": "63",
           "date": "2026-09-27T15:40:59Z",
@@ -306,11 +316,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.10.10",
-      "versionDate": "2026-09-27T15:40:59Z",
-      "versionDescription": "Ready for FlareStore\n• This source now works in FlareStore (and still in SideStore, AltStore, ESign, Feather and Scarlet)\n• The expiry warning follows your certificate: 3 days before it runs out you'll be reminded to renew it in FlareStore\n• Includes everything from 1.10.9 — better battery life with the same instant sync",
-      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.10/Dayline-1.10.10-unsigned.ipa",
-      "size": 4116095
+      "version": "1.10.11",
+      "versionDate": "2026-09-27T16:00:01Z",
+      "versionDescription": "Instant sharing again\n• Links shared from Safari (or any app) go straight to your sync server again — they appear on your Mac within a second, even when Dayline is closed\n• Works with FlareStore: the app now shares its sign-in with the share sheet (open Dayline once after updating)\n• Offline shares are still kept and added the next time you open Dayline — without duplicates",
+      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.11/Dayline-1.10.11-unsigned.ipa",
+      "size": 4120071
     }
   ],
   "news": [
