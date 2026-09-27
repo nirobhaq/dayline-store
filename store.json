@@ -1,7 +1,10 @@
 {
   "name": "Dayline",
+  "identifier": "com.nirobhaq.dayline.source",
   "subtitle": "Personal daily dashboard — tasks, bookmarks, everything synced.",
   "description": "Dayline is a personal daily dashboard: to-dos with sections, tags and reminders, a bookmark library with rich previews, all synced in real time across Mac and iPhone.",
+  "sourceURL": "https://raw.githubusercontent.com/nirobhaq/dayline-store/main/store.json",
+  "website": "https://github.com/nirobhaq/dayline-store",
   "iconURL": "https://raw.githubusercontent.com/nirobhaq/dayline-store/main/icon.png",
   "tintColor": "#2F9BE8",
   "featuredApps": [
@@ -18,6 +21,16 @@
       "tintColor": "#2F9BE8",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.10.10",
+          "buildVersion": "63",
+          "date": "2026-09-27T15:40:59Z",
+          "localizedDescription": "Ready for FlareStore\n• This source now works in FlareStore (and still in SideStore, AltStore, ESign, Feather and Scarlet)\n• The expiry warning follows your certificate: 3 days before it runs out you'll be reminded to renew it in FlareStore\n• Includes everything from 1.10.9 — better battery life with the same instant sync",
+          "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.10/Dayline-1.10.10-unsigned.ipa",
+          "size": 4116095,
+          "sha256": "61be36abf85c1a5754131720f047677cd5056283655601ff856ef9b810ff00e2",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.10.9",
           "buildVersion": "62",
@@ -292,7 +305,12 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
+      },
+      "version": "1.10.10",
+      "versionDate": "2026-09-27T15:40:59Z",
+      "versionDescription": "Ready for FlareStore\n• This source now works in FlareStore (and still in SideStore, AltStore, ESign, Feather and Scarlet)\n• The expiry warning follows your certificate: 3 days before it runs out you'll be reminded to renew it in FlareStore\n• Includes everything from 1.10.9 — better battery life with the same instant sync",
+      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.10/Dayline-1.10.10-unsigned.ipa",
+      "size": 4116095
     }
   ],
   "news": [
