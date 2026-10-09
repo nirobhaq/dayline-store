@@ -22,6 +22,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.10.12",
+          "buildVersion": "65",
+          "date": "2026-10-09T13:51:44Z",
+          "localizedDescription": "Calmer log, and a fix\n• Category tiles in the Expenses log are now one neutral grey — a column of rows reads as one list instead of a stack of colour chips. Categories keep their colours in Settings\n• Fixed: editing an expense's time across \"now\" (for example 10:12 AM → 10:12 PM today) saved correctly but the row kept showing the old time until the app was reopened",
+          "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.12/Dayline-1.10.12-unsigned.ipa",
+          "size": 4119725,
+          "sha256": "9161c879869baee3f8a1707178e97cab140e1f0eae4d18c0eb9b52cf82954e70",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.10.11",
           "buildVersion": "64",
           "date": "2026-09-27T16:00:01Z",
@@ -316,11 +326,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.10.11",
-      "versionDate": "2026-09-27T16:00:01Z",
-      "versionDescription": "Instant sharing again\n• Links shared from Safari (or any app) go straight to your sync server again — they appear on your Mac within a second, even when Dayline is closed\n• Works with FlareStore: the app now shares its sign-in with the share sheet (open Dayline once after updating)\n• Offline shares are still kept and added the next time you open Dayline — without duplicates",
-      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.11/Dayline-1.10.11-unsigned.ipa",
-      "size": 4120071
+      "version": "1.10.12",
+      "versionDate": "2026-10-09T13:51:44Z",
+      "versionDescription": "Calmer log, and a fix\n• Category tiles in the Expenses log are now one neutral grey — a column of rows reads as one list instead of a stack of colour chips. Categories keep their colours in Settings\n• Fixed: editing an expense's time across \"now\" (for example 10:12 AM → 10:12 PM today) saved correctly but the row kept showing the old time until the app was reopened",
+      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.12/Dayline-1.10.12-unsigned.ipa",
+      "size": 4119725
     }
   ],
   "news": [
