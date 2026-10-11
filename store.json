@@ -22,6 +22,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.10.13",
+          "buildVersion": "66",
+          "date": "2026-10-11T21:06:49Z",
+          "localizedDescription": "Safer sync for your tasks\n• Adding, deleting or moving a task no longer rewrites your other pinned and daily tasks behind the scenes. Only the task you touched is sent, so an edit made on your Mac while the phone was offline can never be overwritten by an untouched task\n• Shares the same engine fix as Dayline Home 1.4.10 on the Mac; sync speed is unchanged (edit-to-device still ~16 ms in the test harness)",
+          "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.13/Dayline-1.10.13-unsigned.ipa",
+          "size": 4125990,
+          "sha256": "2296539839849073a5defabba302a6725b0c200892bacd391550435749383667",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.10.12",
           "buildVersion": "65",
           "date": "2026-10-09T13:51:44Z",
@@ -326,11 +336,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.10.12",
-      "versionDate": "2026-10-09T13:51:44Z",
-      "versionDescription": "Calmer log, and a fix\n• Category tiles in the Expenses log are now one neutral grey — a column of rows reads as one list instead of a stack of colour chips. Categories keep their colours in Settings\n• Fixed: editing an expense's time across \"now\" (for example 10:12 AM → 10:12 PM today) saved correctly but the row kept showing the old time until the app was reopened",
-      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.12/Dayline-1.10.12-unsigned.ipa",
-      "size": 4119725
+      "version": "1.10.13",
+      "versionDate": "2026-10-11T21:06:49Z",
+      "versionDescription": "Safer sync for your tasks\n• Adding, deleting or moving a task no longer rewrites your other pinned and daily tasks behind the scenes. Only the task you touched is sent, so an edit made on your Mac while the phone was offline can never be overwritten by an untouched task\n• Shares the same engine fix as Dayline Home 1.4.10 on the Mac; sync speed is unchanged (edit-to-device still ~16 ms in the test harness)",
+      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.13/Dayline-1.10.13-unsigned.ipa",
+      "size": 4125990
     }
   ],
   "news": [
