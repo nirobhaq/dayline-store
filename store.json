@@ -22,6 +22,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.10.14",
+          "buildVersion": "67",
+          "date": "2026-10-13T15:29:04Z",
+          "localizedDescription": "Shortcuts: pick the wallet too\n• The \"New Transaction\" action now asks \"Paid with?\" and lets you choose from your wallets (Cash, bKash, Card…), the same way it already asks for the amount and category. The action reads \"Log Amount under Category with Wallet\"\n• Shortcuts you saved with a fixed wallet keep it; runs without one now ask",
+          "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.14/Dayline-1.10.14-unsigned.ipa",
+          "size": 4125976,
+          "sha256": "39c77c00d108a63240303eb3f3cb569fad3bdabd6d88d735afa67bba65273ad4",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.10.13",
           "buildVersion": "66",
           "date": "2026-10-11T21:06:49Z",
@@ -336,11 +346,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.10.13",
-      "versionDate": "2026-10-11T21:06:49Z",
-      "versionDescription": "Safer sync for your tasks\n• Adding, deleting or moving a task no longer rewrites your other pinned and daily tasks behind the scenes. Only the task you touched is sent, so an edit made on your Mac while the phone was offline can never be overwritten by an untouched task\n• Shares the same engine fix as Dayline Home 1.4.10 on the Mac; sync speed is unchanged (edit-to-device still ~16 ms in the test harness)",
-      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.13/Dayline-1.10.13-unsigned.ipa",
-      "size": 4125990
+      "version": "1.10.14",
+      "versionDate": "2026-10-13T15:29:04Z",
+      "versionDescription": "Shortcuts: pick the wallet too\n• The \"New Transaction\" action now asks \"Paid with?\" and lets you choose from your wallets (Cash, bKash, Card…), the same way it already asks for the amount and category. The action reads \"Log Amount under Category with Wallet\"\n• Shortcuts you saved with a fixed wallet keep it; runs without one now ask",
+      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.14/Dayline-1.10.14-unsigned.ipa",
+      "size": 4125976
     }
   ],
   "news": [
