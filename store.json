@@ -22,6 +22,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.10.15",
+          "buildVersion": "68",
+          "date": "2026-11-28T10:03:14Z",
+          "localizedDescription": "Liquid Glass expenses\n• New add screen: glass number keys, a white ✓, and a glass delete circle beside the amount.\n• Calculator: tap ± beside the amount for ÷ × − + = keys. Sums like 120 + 45 work out to whole taka, and ✓ saves the total. The keys keep their size and nothing above them moves.\n• Category shows as plain coloured text under the amount (\"Today · 🍔 Food\"). Tapping it opens a grid of category tiles that scrolls and opens on your current pick.\n• Quieter note: no box, just \"Note\" under the amount.\n• Wallet switcher: the chosen wallet sits on a glass lens that slides as you switch.\n• Log: glass search that widens in place (or pull the list down to search), a glass filter button, and glass dropdowns for the category filter and the period. Search now looks through every expense.\n• New glass + button.\n• Shortcuts: \"New Transaction\" asks \"Paid with?\" for the wallet.",
+          "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.15/Dayline-1.10.15-unsigned.ipa",
+          "size": 4293434,
+          "sha256": "28eea16e3353f99b9eebc1549ce762366196d70c7cde186cc2aac5f206b01d3b",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.10.14",
           "buildVersion": "67",
           "date": "2026-10-13T15:29:04Z",
@@ -346,11 +356,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.10.14",
-      "versionDate": "2026-10-13T15:29:04Z",
-      "versionDescription": "Shortcuts: pick the wallet too\n• The \"New Transaction\" action now asks \"Paid with?\" and lets you choose from your wallets (Cash, bKash, Card…), the same way it already asks for the amount and category. The action reads \"Log Amount under Category with Wallet\"\n• Shortcuts you saved with a fixed wallet keep it; runs without one now ask",
-      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.14/Dayline-1.10.14-unsigned.ipa",
-      "size": 4125976
+      "version": "1.10.15",
+      "versionDate": "2026-11-28T10:03:14Z",
+      "versionDescription": "Liquid Glass expenses\n• New add screen: glass number keys, a white ✓, and a glass delete circle beside the amount.\n• Calculator: tap ± beside the amount for ÷ × − + = keys. Sums like 120 + 45 work out to whole taka, and ✓ saves the total. The keys keep their size and nothing above them moves.\n• Category shows as plain coloured text under the amount (\"Today · 🍔 Food\"). Tapping it opens a grid of category tiles that scrolls and opens on your current pick.\n• Quieter note: no box, just \"Note\" under the amount.\n• Wallet switcher: the chosen wallet sits on a glass lens that slides as you switch.\n• Log: glass search that widens in place (or pull the list down to search), a glass filter button, and glass dropdowns for the category filter and the period. Search now looks through every expense.\n• New glass + button.\n• Shortcuts: \"New Transaction\" asks \"Paid with?\" for the wallet.",
+      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.15/Dayline-1.10.15-unsigned.ipa",
+      "size": 4293434
     }
   ],
   "news": [
