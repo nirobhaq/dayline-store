@@ -22,6 +22,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.10.16",
+          "buildVersion": "69",
+          "date": "2026-11-28T13:00:38Z",
+          "localizedDescription": "Faster entry, clearer state\n• Requires iOS 26 or later.\n• Faster motion: the add screen, search and the filter and period dropdowns open and close more quickly.\n• Note suggestions fill more: tapping a past note also fills its category and amount when those are still empty, and the pill shows the amount it will fill.\n• Search takes your typing at once; no letters are lost.\n• The add screen shows what is needed: \"Category\" is white with a chevron until you choose one, and ✓ stays dimmed until there is an amount and a category.\n• New start-over button (top right) clears the amount, note and category, with a 4-second Undo.\n• The ✕ is brighter, and the wallet tabs sit in the centre.",
+          "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.16/Dayline-1.10.16-unsigned.ipa",
+          "size": 4203081,
+          "sha256": "44d00ff1374bc4f7342ddb5c8b8f3e13a6acbf51ad66873aefef20d10970703f",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.10.15",
           "buildVersion": "68",
           "date": "2026-11-28T10:03:14Z",
@@ -356,11 +366,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.10.15",
-      "versionDate": "2026-11-28T10:03:14Z",
-      "versionDescription": "Liquid Glass expenses\n• New add screen: glass number keys, a white ✓, and a glass delete circle beside the amount.\n• Calculator: tap ± beside the amount for ÷ × − + = keys. Sums like 120 + 45 work out to whole taka, and ✓ saves the total. The keys keep their size and nothing above them moves.\n• Category shows as plain coloured text under the amount (\"Today · 🍔 Food\"). Tapping it opens a grid of category tiles that scrolls and opens on your current pick.\n• Quieter note: no box, just \"Note\" under the amount.\n• Wallet switcher: the chosen wallet sits on a glass lens that slides as you switch.\n• Log: glass search that widens in place (or pull the list down to search), a glass filter button, and glass dropdowns for the category filter and the period. Search now looks through every expense.\n• New glass + button.\n• Shortcuts: \"New Transaction\" asks \"Paid with?\" for the wallet.",
-      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.15/Dayline-1.10.15-unsigned.ipa",
-      "size": 4293434
+      "version": "1.10.16",
+      "versionDate": "2026-11-28T13:00:38Z",
+      "versionDescription": "Faster entry, clearer state\n• Requires iOS 26 or later.\n• Faster motion: the add screen, search and the filter and period dropdowns open and close more quickly.\n• Note suggestions fill more: tapping a past note also fills its category and amount when those are still empty, and the pill shows the amount it will fill.\n• Search takes your typing at once; no letters are lost.\n• The add screen shows what is needed: \"Category\" is white with a chevron until you choose one, and ✓ stays dimmed until there is an amount and a category.\n• New start-over button (top right) clears the amount, note and category, with a 4-second Undo.\n• The ✕ is brighter, and the wallet tabs sit in the centre.",
+      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.16/Dayline-1.10.16-unsigned.ipa",
+      "size": 4203081
     }
   ],
   "news": [

@@ -48,7 +48,7 @@ def main() -> None:
         "downloadURL": f"https://github.com/{REPO}/releases/download/v{version}/{os.path.basename(ipa)}",
         "size": len(blob),
         "sha256": hashlib.sha256(blob).hexdigest(),
-        "minOSVersion": "17.0",
+        "minOSVersion": "26.0",
     })
     mirror_legacy_fields(app)
     write(data)
