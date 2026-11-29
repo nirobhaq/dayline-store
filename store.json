@@ -22,6 +22,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.10.17",
+          "buildVersion": "70",
+          "date": "2026-11-29T14:10:18Z",
+          "localizedDescription": "Cleaner To-Do and a neutral tab bar\n• To-Do: one soft card per section, with no outlines and shorter headings.\n• To-Do: swipe a task left to delete it, with a 4-second Undo. The ✕ on every row is gone.\n• To-Do: finished tasks fold into an \"N done\" line you can tap to expand.\n• To-Do: the add field is a glass capsule.\n• Tab bar: the selected tab sits on a neutral glass lens with a white label. Cyan is now kept for checkmarks.\n• The + button on To-Do and Bookmarks is white glass.",
+          "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.17/Dayline-1.10.17-unsigned.ipa",
+          "size": 4267790,
+          "sha256": "fbb584b7608ce78306dc7467d83ba7f2d624a6f7b8765b8dd259234af5ac6f8f",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.10.16",
           "buildVersion": "69",
           "date": "2026-11-28T13:00:38Z",
@@ -366,11 +376,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.10.16",
-      "versionDate": "2026-11-28T13:00:38Z",
-      "versionDescription": "Faster entry, clearer state\n• Requires iOS 26 or later.\n• Faster motion: the add screen, search and the filter and period dropdowns open and close more quickly.\n• Note suggestions fill more: tapping a past note also fills its category and amount when those are still empty, and the pill shows the amount it will fill.\n• Search takes your typing at once; no letters are lost.\n• The add screen shows what is needed: \"Category\" is white with a chevron until you choose one, and ✓ stays dimmed until there is an amount and a category.\n• New start-over button (top right) clears the amount, note and category, with a 4-second Undo.\n• The ✕ is brighter, and the wallet tabs sit in the centre.",
-      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.16/Dayline-1.10.16-unsigned.ipa",
-      "size": 4203081
+      "version": "1.10.17",
+      "versionDate": "2026-11-29T14:10:18Z",
+      "versionDescription": "Cleaner To-Do and a neutral tab bar\n• To-Do: one soft card per section, with no outlines and shorter headings.\n• To-Do: swipe a task left to delete it, with a 4-second Undo. The ✕ on every row is gone.\n• To-Do: finished tasks fold into an \"N done\" line you can tap to expand.\n• To-Do: the add field is a glass capsule.\n• Tab bar: the selected tab sits on a neutral glass lens with a white label. Cyan is now kept for checkmarks.\n• The + button on To-Do and Bookmarks is white glass.",
+      "downloadURL": "https://github.com/nirobhaq/dayline-store/releases/download/v1.10.17/Dayline-1.10.17-unsigned.ipa",
+      "size": 4267790
     }
   ],
   "news": [
